@@ -1,0 +1,7 @@
+mesaj_listesi=[34,45,567,787,89,12]
+print(mesaj_listesi)
+print(mesaj_listesi[0])
+mesaj_listem="En derin yaralar , en güçlü yanlarımızı oluşturur."
+mesaj_listem1= mesaj_listem.split()
+print("mesajın tamamı: " ,mesaj_listem)
+print("mesajın ikinci indexi: " ,mesaj_listem1[2])
